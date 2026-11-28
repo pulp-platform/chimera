@@ -97,6 +97,7 @@ vsim-test:
       - TESTNAME:
           - testCluster
           - testClusterOffload
+          - testClusterFence
           - testMemBypass
           - testPeripheralsGating
           - testHyperbusAddr
