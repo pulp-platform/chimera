@@ -13,6 +13,7 @@ dependencies:
   axi:                      { git: https://github.com/colluca/axi,                            rev: multicast }
   cheshire:                 { git: "https://github.com/pulp-platform/cheshire.git",           rev: 1b6ba6294a5925a5dc199b4f98704adb76648ed1}
   snitch_cluster:           { git: "https://github.com/viv-eth/snitch_cluster.git",           rev: 80a5b11a4c214c77bd08605891a098f176e05164} # 5b2fccd + fence fix
+  cva6:                     { git: "https://github.com/viv-eth/cva6.git",                     rev: 2bf823a98342453c13951223785bea80b1751453} # Cheshire's 630bd959 + fetch deadlock fix
   common_cells:             { git: "https://github.com/pulp-platform/common_cells.git",       version: 1.31.1}
   idma:                     { git: "https://github.com/pulp-platform/iDMA.git",               version: 0.6.5 }
   memory_island:            { git: "https://github.com/pulp-platform/memory_island.git",      rev: 64828cb7a9ccc1f1656ec92d06129072f445c319 } # main branch

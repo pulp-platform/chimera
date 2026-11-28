@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - `hw`: Bump Snitch Cluster to drive the LSU's `caq_empty_o` without a CAQ; a `fence` on the FPU-less Snitch cores hung before.
 - `sw`: Add `testClusterFence`, an offload whose cluster function executes a `fence`.
+- `hw`: Pin CVA6 with a fix for an instruction-fetch deadlock while the host runs from the memory island.
 
 ## [0.2.0] - 2026-04-17
 
